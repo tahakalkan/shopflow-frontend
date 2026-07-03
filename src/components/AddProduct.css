@@ -1,0 +1,50 @@
+.add-product-container {
+  width: 400px;
+  margin: 50px auto;
+  padding: 30px;
+  background-color: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+
+.add-product-container h2 {
+  margin-bottom: 25px;
+  color: #333;
+}
+
+.add-product-container input {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 15px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  box-sizing: border-box;
+  font-size: 14px;
+}
+
+.add-product-container input:focus {
+  outline: none;
+  border-color: #4f46e5;
+}
+
+.add-product-container button {
+  width: 100%;
+  padding: 12px;
+  background-color: #4f46e5;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 15px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.add-product-container button:hover {
+  background-color: #4338ca;
+}
+
+.back-button {
+  margin-top: 10px;
+  background-color: #6b7280 !important;
+}
